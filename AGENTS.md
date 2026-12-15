@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- New application code uses JavaScript/JSX and plain semantic CSS rather than Tailwind utilities; preserve platform-owned TypeScript configuration and generated files required by TanStack Start.
+- MiliChat retrieval code lives in `src/lib/rag/`: model calls stay in `.server.js` modules, while chunking, cosine ranking, and source-label construction remain pure and unit-testable.
+- Centralized interface translations live in `src/i18n/translations/`; every language dictionary must expose the same keys, and Arabic must use the shared RTL styles rather than a separate site.
