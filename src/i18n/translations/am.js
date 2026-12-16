@@ -6,7 +6,7 @@ export default {
     eyebrow: "ሰላም፣ እኔ ሚሊዮን ዋሪሶ ነኝ።", titleA: "ዲጂታል ተሞክሮዎችን", titleB: "መገንባት።", titleC: "ብልህ መፍትሄዎችን", titleD: "ማሰራረጅ።",
     role: "ፉል-ስታክ ዴቨሎፐር · በAI የሚሠሩ መተግበሪያዎች ዴቨሎፐር",
     description: "ሀሳቦችን ወደ ተግባራዊ ዲጂታል መፍትሄዎች እለውጣለሁ። ከምላሽ ሰጪ ድረ-ገጾችና ፉል-ስታክ መተግበሪያዎች እስከ ብልህ AI ሥርዓቶች፣ እውነተኛ ችግሮችን የሚፈታ ቴክኖሎጅ መገንባት እወዳለሁ።",
-    explore: "ሥራዎቼን ይመልከቱ", connect: "እንገናኝ", cv: "CV አውርድ", location: "ኢትዮጵያ", portraitAlt: "ሚሊዮን ዋሪሶ በበርገንዲ ሱትና በጥቁር ዳራ",
+    explore: "ሥራዎቼን ይመልከቱ", connect: "እንገናኝ", cv: "CV አውርድ", cvUnavailable: "የCV ፋይል በቅርቡ ይመጣል", location: "ኢትዮጵያ", portraitAlt: "ሚሊዮን ዋሪሶ በበርገንዲ ሱትና በጥቁር ዳራ",
     cardLabel: "ዓላማ ያለው ኢንጂነሪንግ", cardText: "ሰዎችን፣ ማህበረሰቦችንና ተግባራዊ ችግሮችን ያሰበ ሶፍትዌር።", scroll: "ለማወቅ ወደ ታች ይሂዱ",
   },
   about: {
@@ -28,8 +28,8 @@ export default {
   skills: { eyebrow: "03 / ቴክኒካዊ ችሎታዎች", title: "ተግባራዊ የመሣሪያ ስብስብ።", description: "የተማርኩላቸውና የምሠራባቸው ቴክኖሎጅዎች—ያልተረጎገጡ ደረጃዎች ወይም የባለሙያነት ግምቶች ሳይኖሩ።", categories: { frontend: "ፍሮንትኤንድ", backend: "ባክኤንድ", database: "ዳታቤዝ", ai: "AI ልማት", tools: "የልማት መሣሪያዎች" }, note: "ሁልጊዜ መማር። ሁልጊዜ መገንባት።" },
   experience: {
     eyebrow: "04 / ልምድና አመራር", title: "መገንባት። ትብብር። አመራር።", description: "በሶፍትዌር ልማት፣ በአማካሪነት፣ በንግድ ዲጂታይዜሽንና በተግባራዊ ችግር መፍታት ላይ ያሉ ሚናዎችና ተነሳሽነቶች።",
-    status: { unspecified: "ቀኖች አልተገለጹም", verify: "የአሁኑ ሁኔታና ቀኖች ማረጋገጥ ያለባቸው", former: "የቀድሞ ሚና", initiative: "የቴክኖሎጅ ተነሳሽነት" },
-    items: { sofOmar: { role: "ፉል-ስታክ ዴቨሎፐር", focus: "ሶፍትዌር ልማት" }, osu: { role: "ሲኒየር ፉል-ስታክ ዴቨሎፐር", focus: "ፉል-ስታክ ልማት · ማረጋገጫ በመጠባበቅ" }, hucisa: { role: "የአማካሪነት ክፍል ኃላፊ", focus: "አማካሪነት · የቴክኖሎጅ አመራር" }, evangadi: { role: "የዲጂታል ፕሮጀክት ተሳትፎ", focus: "ተግባራዊ ፕሮጀክቶች · በትብብር ትምህርት" }, humsj: { role: "የቀድሞ የፋይናንስ ሥራ አስኪያጅ", focus: "የንግድና የድርጅት እንቅስቃሴ" }, batuTech: { role: "የቴክኖሎጅ ተነሳሽነት", focus: "ዲጂታል መፍትሄዎች · የቴክኖሎጅ ትምህርት" } },
+    status: { unspecified: "ቀኖች አልተገለጹም", verify: "የአሁኑ ሁኔታና ቀኖች ማረጋገጥ ያለባቸው", former: "የቀድሞ ሚና", internship: "የቀድሞ የልምድ ሥራ", initiative: "የቴክኖሎጅ ተነሳሽነት" },
+    items: { sofOmar: { role: "ፉል-ስታክ ዴቨሎፐር", focus: "ሶፍትዌር ልማት" }, osu: { role: "ሲኒየር ፉል-ስታክ ዴቨሎፐር", focus: "የፉል-ስታክ ልማት የልምድ ሥራ" }, hucisa: { role: "የአማካሪነት ክፍል ኃላፊ", focus: "አማካሪነት · የቴክኖሎጅ አመራር" }, evangadi: { role: "የዲጂታል ፕሮጀክት ተሳትፎ", focus: "ተግባራዊ ፕሮጀክቶች · በትብብር ትምህርት" }, humsj: { role: "የቀድሞ የፋይናንስ ሥራ አስኪያጅ", focus: "የንግድና የድርጅት እንቅስቃሴ" }, batuTech: { role: "የቴክኖሎጅ ተነሳሽነት", focus: "ዲጂታል መፍትሄዎች · የቴክኖሎጅ ትምህርት" } },
   },
   projects: {
     eyebrow: "05 / ተመራጭ ፕሮጀክቶች", title: "የገንባኳቸው ነገሮች።", subtitle: "ሀሳቦችን ወደ ተግባራዊ ዲጂታል መፍትሄዎች መለወጥ።",
@@ -54,7 +54,7 @@ export default {
   },
   contact: {
     eyebrow: "07 / እውቂያ", title: "ትርጉም ያለው ነገር እንገንባ።", description: "ሀሳብ፣ ፕሮጀክት ወይም እድል አለዎት? እንገናኝና ጠቃሚ ነገር እንፍጠር።", name: "ስም", namePlaceholder: "ስምዎ", email: "ኢሜይል", emailPlaceholder: "you@example.com", subject: "ርዕስ", subjectPlaceholder: "ምን መወያየት ይፈልጋሉ?", message: "መልዕክት", messagePlaceholder: "ስለ ሀሳብዎ፣ ፕሮጀክትዎ ወይም እድልዎ ይንገሩኝ…",
-    send: "መልዕክት ላክ", sending: "በመላክ ላይ…", success: "እናመሰግናለን—መልዕክትዎ ተልኳል።", error: "መልዕክትዎ መላክ አልተቻለም። እንደገና ይሞክሩ ወይም በማኅበራዊ አገናኞቹ ይገናኙ።", validation: "እባክዎ ሁሉንም መስኮች በትክክለኛ ኢሜይል ይሙሉ።", alternative: "ሌላ መንገድ ይመርጣሉ?", privacy: "መልዕክትዎ በደህና ሁኔታ ወደ ሚሊዮን ፖርትፎሊዮ መልዕክት ሳጥን ይላካል።",
+    send: "መልዕክት ላክ", sending: "በመላክ ላይ…", success: "እናመሰግናለን—መልዕክትዎ ተልኳል።", error: "መልዕክትዎ መላክ አልተቻለም። እንደገና ይሞክሩ ወይም በማኅበራዊ አገናኞቹ ይገናኙ።", validation: "እባክዎ ሁሉንም መስኮች በትክክለኛ ኢሜይል ይሙሉ።", alternative: "ሌላ መንገድ ይመርጣሉ?", privacy: "መልዕክትዎ ሚሊዮን እንዲገመግመው በደህና ሁኔታ ይቀመጣል።",
   },
   footer: { tagline: "ትርጉም ያላቸው ዲጂታል ተሞክሮዎችን መገንባት።", navigation: "ያስሱ", connect: "ይገናኙ", rights: "መብቶቹ በህግ የተጠበቁ ናቸው።", built: "በኢትዮጵያ በዓላማ የተገነባ።" },
   admin: {

@@ -10,7 +10,7 @@ export default {
     titleD: "SOLUTIONS.",
     role: "Full-Stack Developer · AI-Powered Application Developer",
     description: "I transform ideas into practical digital solutions. From responsive websites and full-stack applications to intelligent AI-powered systems, I enjoy building technology that solves real-world problems.",
-    explore: "Explore My Work", connect: "Let’s Connect", cv: "Download CV", location: "Ethiopia",
+    explore: "Explore My Work", connect: "Let’s Connect", cv: "Download CV", cvUnavailable: "CV file coming soon", location: "Ethiopia",
     portraitAlt: "Million Wariso wearing a burgundy suit against a black background",
     cardLabel: "Purpose-led engineering", cardText: "Software with people, communities, and practical problems in mind.", scroll: "Scroll to discover",
   },
@@ -41,10 +41,10 @@ export default {
   skills: { eyebrow: "03 / TECHNICAL SKILLS", title: "A PRACTICAL TOOLKIT.", description: "Technologies I have learned and work with—without invented ratings or mastery claims.", categories: { frontend: "Frontend", backend: "Backend", database: "Database", ai: "AI Development", tools: "Development Tools" }, note: "Always learning. Always building." },
   experience: {
     eyebrow: "04 / EXPERIENCE & LEADERSHIP", title: "BUILDING. COLLABORATING. LEADING.", description: "Roles and initiatives across software development, mentorship, business digitalization, and practical problem solving.",
-    status: { unspecified: "Dates not stated", verify: "Current status and dates to verify", former: "Former role", initiative: "Technology initiative" },
+    status: { unspecified: "Dates not stated", verify: "Current status and dates to verify", former: "Former role", internship: "Former internship", initiative: "Technology initiative" },
     items: {
       sofOmar: { role: "Full-Stack Developer", focus: "Software development" },
-      osu: { role: "Senior Full-Stack Developer", focus: "Full-stack development · Verification pending" },
+      osu: { role: "Senior Full-Stack Developer", focus: "Full-stack development internship" },
       hucisa: { role: "Mentorship Head", focus: "Mentorship · Technology leadership" },
       evangadi: { role: "Digital project activities", focus: "Practical projects · Collaborative learning" },
       humsj: { role: "Former Finance Manager", focus: "Business and organizational activity" },
@@ -91,7 +91,7 @@ export default {
     eyebrow: "07 / CONTACT", title: "LET’S BUILD SOMETHING MEANINGFUL.", description: "Have an idea, a project, or an opportunity? Let’s connect and create something valuable.",
     name: "Name", namePlaceholder: "Your name", email: "Email", emailPlaceholder: "you@example.com", subject: "Subject", subjectPlaceholder: "What would you like to discuss?", message: "Message", messagePlaceholder: "Tell me about your idea, project, or opportunity…",
     send: "Send Message", sending: "Sending…", success: "Thank you—your message has been sent.", error: "Your message could not be sent. Please try again or connect through one of the social links.",
-    validation: "Please complete every field with a valid email address.", alternative: "Prefer another channel?", privacy: "Your message is sent securely to Million’s portfolio inbox.",
+    validation: "Please complete every field with a valid email address.", alternative: "Prefer another channel?", privacy: "Your message is stored securely for Million to review.",
   },
   footer: { tagline: "Building meaningful digital experiences.", navigation: "Explore", connect: "Connect", rights: "All rights reserved.", built: "Built with purpose in Ethiopia." },
   admin: {

@@ -6,7 +6,7 @@ export default {
     eyebrow: "NAGAA, ANI MILLION WARISO.", titleA: "MUUXANNOO DIJITAALAA", titleB: "IJAARUU.", titleC: "FURMAATA SAMMAA", titleD: "IJAARUU.",
     role: "Full-Stack Developer · AI-Powered Application Developer",
     description: "Yaada gara furmaata dijitaalaa hojiitti hiika nan jijjiira. Websaayitii deeggartuu irraa kaasee hanga applikeeshinii full-stack fi sirna AI beekamuu, teknooloojiin rakkina dhugaa furu ijaaruu jaalladha.",
-    explore: "Hojii Koo Daawwadhu", connect: "Haa Wal Quunnamnu", cv: "CV Buufadhu", location: "Itoophiyaa", portraitAlt: "Million Wariso uffata burgundy uffatee duugaa gurraacha dursee",
+    explore: "Hojii Koo Daawwadhu", connect: "Haa Wal Quunnamnu", cv: "CV Buufadhu", cvUnavailable: "Faayiliin CV dhiyootti dhufa", location: "Itoophiyaa", portraitAlt: "Million Wariso uffata burgundy uffatee duugaa gurraacha dursee",
     cardLabel: "Injinirummaa kaayyoo qabu", cardText: "Softiweerii namoota, hawaasa fi rakkina hojiirra oolu yaada keessa qabu.", scroll: "Dabalataaf gadi bu’i",
   },
   about: {
@@ -28,8 +28,8 @@ export default {
   skills: { eyebrow: "03 / DANDEETTII TEKNIKAA", title: "MEESHAALEE HOJII.", description: "Teknooloojii baradhe fi hojjadhu—sadarkaa ykn dandeettii hin sobine.", categories: { frontend: "Frontend", backend: "Backend", database: "Kuusaa daataa", ai: "AI Development", tools: "Meeshaalee Development" }, note: "Yeroo hunda barachuu. Yeroo hunda ijaaruu." },
   experience: {
     eyebrow: "04 / MUUXANNOO FI HOGEENS", title: "IJAARUU. WAL TUMUU. HOGEESSUU.", description: "Gahee fi eegalummaa software development, mentorship, dijitaala daldalaa fi furmaata hojiirra oolu.",
-    status: { unspecified: "Guyyaan hin kenamin", verify: "Haala fi guyyaa amma mirkaneessuu qaba", former: "Gahee darbe", initiative: "Eegalummaa teknooloojii" },
-    items: { sofOmar: { role: "Full-Stack Developer", focus: "Software development" }, osu: { role: "Senior Full-Stack Developer", focus: "Full-stack development · Mirkanaa’aa jira" }, hucisa: { role: "Mentorship Head", focus: "Mentorship · Hogeensa teknooloojii" }, evangadi: { role: "Hojii pirojeektii dijitaalaa", focus: "Pirojeektii hojiirra oolu · Barumsa wal tumsa" }, humsj: { role: "Former Finance Manager", focus: "Hojii daldalaa fi dhaabbataa" }, batuTech: { role: "Eegalummaa teknooloojii", focus: "Furmaata dijitaalaa · Barnoota teknooloojii" } },
+    status: { unspecified: "Guyyaan hin kenamin", verify: "Haala fi guyyaa amma mirkaneessuu qaba", former: "Gahee darbe", internship: "Internship darbe", initiative: "Eegalummaa teknooloojii" },
+    items: { sofOmar: { role: "Full-Stack Developer", focus: "Software development" }, osu: { role: "Senior Full-Stack Developer", focus: "Internship full-stack development" }, hucisa: { role: "Mentorship Head", focus: "Mentorship · Hogeensa teknooloojii" }, evangadi: { role: "Hojii pirojeektii dijitaalaa", focus: "Pirojeektii hojiirra oolu · Barumsa wal tumsa" }, humsj: { role: "Former Finance Manager", focus: "Hojii daldalaa fi dhaabbataa" }, batuTech: { role: "Eegalummaa teknooloojii", focus: "Furmaata dijitaalaa · Barnoota teknooloojii" } },
   },
   projects: {
     eyebrow: "05 / PIROJEKTII FILATAMOO", title: "WANTI IJAARE.", subtitle: "Yaada gara furmaata dijitaalaa hojiirra oolutti jijjiiruu.",
@@ -53,7 +53,7 @@ export default {
   },
   contact: {
     eyebrow: "07 / QUUNNAMAA", title: "WANTA BARAARU HAA IJAARNU.", description: "Yaada, pirojeektii ykn carraa qabduu? Haa wal quunnamnuu wanta fayyadama qabu haa uunnu.", name: "Maqaa", namePlaceholder: "Maqaa kee", email: "Imeelii", emailPlaceholder: "you@example.com", subject: "Mata duree", subjectPlaceholder: "Waa’ee maalii mari’achuu barbaadda?", message: "Ergaa", messagePlaceholder: "Waa’ee yaada, pirojeektii ykn carraa keetii na himi…",
-    send: "Ergaa Ergi", sending: "Ergamaa jira…", success: "Galatoomi—ergaan kee ergameera.", error: "Ergaan kee erguu hin dandeenye. Irra deebi’ii yaali ykn liinkii hawaasaa fayyadami.", validation: "Meeshaalee hunda imeelii sirrii ta’een guuti.", alternative: "Karaa biraa filattaa?", privacy: "Ergaan kee nagaan gara inbox portfolio Milliontti ergama.",
+    send: "Ergaa Ergi", sending: "Ergamaa jira…", success: "Galatoomi—ergaan kee ergameera.", error: "Ergaan kee erguu hin dandeenye. Irra deebi’ii yaali ykn liinkii hawaasaa fayyadami.", validation: "Meeshaalee hunda imeelii sirrii ta’een guuti.", alternative: "Karaa biraa filattaa?", privacy: "Ergaan kee Million akka ilaalluuf nagaan kuufama.",
   },
   footer: { tagline: "Muuxannoo dijitaalaa baraaru ijaaruu.", navigation: "Qoradhu", connect: "Quunnamaa", rights: "Mirgi hundi eegamaadha.", built: "Itoophiyaa keessatti kaayyoodhaan ijaarame." },
   admin: {

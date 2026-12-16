@@ -4,7 +4,9 @@ Status: paused because workspace credits ran out. Resume only when credits are a
 
 Completed groundwork: both personal photos and four real project previews are CDN assets; four complete translation dictionaries share 262 entries; plain-CSS design system; chunking, citations, multilingual ranking, Gemini document extraction, embedding, and processing utilities; focused RAG/validation tests. Actual English–Afaan Oromo and Amharic–Arabic retrieval checks passed.
 
-- [ ] Confirm MiliChat conversation shape and storage, Oromia State University role status, CV availability, and administrator email.
+- [x] Confirm MiliChat uses separate conversation threads stored in this browser.
+- [x] Present the Oromia State University role as a former internship without invented dates.
+- [ ] Confirm CV availability and administrator email.
 - [ ] Build the complete responsive portfolio with authentic photos, project details, filtering, timeline, navigation, and contact flow.
 - [ ] Localize the full interface and MiliChat into English, Amharic, Afaan Oromo, and Arabic with RTL support.
 - [ ] Connect secure server-side Gemini generation, multilingual embeddings, document ingestion, and source-grounded retrieval.

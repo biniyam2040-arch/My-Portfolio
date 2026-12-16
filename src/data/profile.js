@@ -26,9 +26,8 @@ export const experience = [
     id: "osu",
     roleKey: "experience.items.osu.role",
     organization: "Oromia State University",
-    statusKey: "experience.status.verify",
+    statusKey: "experience.status.internship",
     focusKey: "experience.items.osu.focus",
-    needsVerification: true,
   },
   {
     id: "hucisa",
