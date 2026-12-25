@@ -9,7 +9,7 @@ export function getPortfolioSources() {
     {
       id: "portfolio-profile",
       original_filename: "Portfolio — Profile and education",
-      content: `${en.about.lead}\n${en.about.paragraph1}\n${en.about.paragraph2}\n${en.about.paragraph3}\nEducation: ${profile.degree} at ${profile.university}; ${en.about.degree}. ${en.about.scholarship}: ${en.about.course}, ${en.about.completed}. Location: ${profile.location}. Philosophy: ${en.about.philosophy}. Approved social links: ${socialLinks.map((link) => `${link.label}: ${link.url}`).join("; ")}.`,
+      content: `${en.about.lead}\n${en.about.paragraph1}\n${en.about.paragraph2}\n${en.about.paragraph3}\n${en.about.scholarship}: ${en.about.course}, ${en.about.completed}. Contact: ${profile.email}; ${profile.phone}. Philosophy: ${en.about.philosophy}. Approved social links: ${socialLinks.map((link) => `${link.label}: ${link.url}`).join("; ")}.`,
     },
     {
       id: "portfolio-journey",

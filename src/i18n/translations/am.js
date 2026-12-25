@@ -3,22 +3,22 @@ export default {
   nav: { home: "መነሻ", about: "ስለ እኔ", skills: "ችሎታዎች", journey: "ጉዞ", experience: "ልምድ", projects: "ፕሮጀክቶች", aiLab: "AI ላብ", contact: "እውቂያ", talk: "እንወያይ", menu: "አሰሳ ክፈት", close: "አሰሳ ዝጋ", admin: "የእውቀት አስተዳዳሪ" },
   common: { loading: "በመጫን ላይ…", optional: "አማራጭ", learnMore: "ተጨማሪ እወቅ", viewDetails: "የፕሮጀክት ዝርዝር", close: "ዝጋ", previous: "ቀዳሚ", next: "ቀጣይ", openLink: "በአዲስ ትር ክፈት", showTopics: "ርዕሶችን አሳይ", hideTopics: "ርዕሶችን ደብቅ", copy: "ቅዳ", copied: "ተቀድቷል", retry: "እንደገና ሞክር", backHome: "ወደ ፖርትፎሊዮ ተመለስ" },
   hero: {
-    eyebrow: "ሰላም፣ እኔ ሚሊዮን ዋሪሶ ነኝ።", titleA: "ዲጂታል ተሞክሮዎችን", titleB: "መገንባት።", titleC: "ብልህ መፍትሄዎችን", titleD: "ማሰራረጅ።",
+    eyebrow: "ሰላም፣ እኔ ቢኒያም ወልደሚካኤል ነኝ።", titleA: "በAI የሚሠሩ ሥርዓቶች።", titleB: "ፉል-ስታክ አስተሳሰብ።", titleC: "ለእውነተኛው ዓለም", titleD: "የተገነባ።",
     role: "ፉል-ስታክ ዴቨሎፐር · በAI የሚሠሩ መተግበሪያዎች ዴቨሎፐር",
     description: "ሀሳቦችን ወደ ተግባራዊ ዲጂታል መፍትሄዎች እለውጣለሁ። ከምላሽ ሰጪ ድረ-ገጾችና ፉል-ስታክ መተግበሪያዎች እስከ ብልህ AI ሥርዓቶች፣ እውነተኛ ችግሮችን የሚፈታ ቴክኖሎጅ መገንባት እወዳለሁ።",
-    explore: "ሥራዎቼን ይመልከቱ", connect: "እንገናኝ", cv: "CV አውርድ", cvUnavailable: "የCV ፋይል በቅርቡ ይመጣል", location: "ኢትዮጵያ", portraitAlt: "ሚሊዮን ዋሪሶ በበርገንዲ ሱትና በጥቁር ዳራ",
+    explore: "ሥራዎቼን ይመልከቱ", connect: "እንገናኝ", cv: "CV አውርድ", cvUnavailable: "የCV ፋይል በቅርቡ ይመጣል", location: "", portraitAlt: "Biniyam Weldemikael",
     cardLabel: "ዓላማ ያለው ኢንጂነሪንግ", cardText: "ሰዎችን፣ ማህበረሰቦችንና ተግባራዊ ችግሮችን ያሰበ ሶፍትዌር።", scroll: "ለማወቅ ወደ ታች ይሂዱ",
   },
   about: {
     eyebrow: "01 / ስለ እኔ", title: "ከኮድ በስተቀር።",
-    lead: "እኔ ሚሊዮን ዋሪሶ፣ በሐረማያ ዩኒቨርሲቲ የኢንፎርሜሽን ሲስተምስ ተማሪና ጠቃሚ ዲጂታል ምርቶችን በመገንባት ላይ ፍላጎት ያለኝ ፉል-ስታክ ዴቨሎፐር ነኝ።",
+    lead: "እኔ ቢኒያም ወልደሚካኤል፣ ሀሳቦችን ወደ ጠቃሚ ዲጂታል ምርቶች የምለውጥ ፉል-ስታክ ዴቨሎፐር ነኝ።",
     paragraph1: "ጉዞዬ በኮምፒውተር መሠረታዊ እውቀት፣ HTML እና CSS ጀምሯል። በዚያ ቀጥሎ ጃቫስክሪፕት፣ የፕሮግራሚንግ ምክንያት፣ ምላሽ ሰጪ ድር ልማት፣ React፣ Node.js፣ ዳታቤዞች፣ REST APIs እና በAI የሚሠሩ መተግበሪያዎችን አጥንቻለሁ።",
     paragraph2: "በተግባራዊ ፕሮጀክቶች፣ በትብብር ትምህርትና በቴክኖሎጅ ተነሳሽነቶች፣ በትምህርት፣ በንግድ፣ በግብርናና በማህበረሰቤ ውስጥ ያሉ እውነተኛ ችግሮችን በመፍታት ላይ ፍላጎት አድጎብኛል።",
     paragraph3: "ቴክኖሎጅ በዋናነት ጠቃሚ የሚሆነው ትርጉም ያለው ተጽዕኖ ሲፈጥር ነው ብዬ አምናለሁ።",
     philosophy: "በዓላማ ግንባታ። በተለዋዋጭ ትምህርት። ትርጉም ያለው ቴክኖሎጅ ፍጠር።", philosophyLabel: "የልማት ፍልስፍናዬ",
-    education: "ትምህርት", degree: "BSc በኢንፎርሜሽን ሲስተምስ · አራተኛ ዓመት ተማሪ", scholarship: "የEvangadi Tech ስኮላርሺፕ ተቀባይ", course: "በAI የሚሠራ ፉል-ስታክ መተግበሪያ ልማት", completed: "ኖቬምበር 21፣ 2026 ተጠናቋል",
+    education: "ትምህርት", degree: "ፉል-ስታክ መተግበሪያ ልማት", scholarship: "የEvangadi Tech ስኮላርሺፕ ተቀባይ", course: "በAI የሚሠራ ፉል-ስታክ መተግበሪያ ልማት", completed: "ኖቬምበር 21፣ 2026 ተጠናቋል",
     interests: "የተጽዕኖ ዘርፎች", interestList: "ትምህርት · ንግድ · ግብርና · ማህበረሰብ", basedIn: "መኖሪያ", identity: "ሙያዊ ማንነት",
-    graduationAlt: "ሚሊዮን ዋሪሶ በምረቃ ሥነ-ስርዓት የEvangadi Tech የማጠናቀቂያ ሰርተፍኬት ይዞ", milestone: "የትምህርት ምሽግ", graduationCaption: "Evangadi Tech · AI-Powered Development Program",
+    graduationAlt: "ቢኒያም ወልደሚካኤል የEvangadi Tech የማጠናቀቂያ ሰርተፍኬት ይዞ", milestone: "የትምህርት ምሽግ", graduationCaption: "Evangadi Tech · AI-Powered Development Program",
   },
   journey: {
     eyebrow: "02 / የትምህርት ጉዞ", title: "ከHTML እስከ AI-POWERED መተግበሪያ ልማት።", description: "በEvangadi Tech AI-Powered Full-Stack Application Development ኮርስ ውስጥ ያለው እውነተኛ የትምህርት ታሪክ።",
@@ -34,29 +34,42 @@ export default {
   projects: {
     eyebrow: "05 / ተመራጭ ፕሮጀክቶች", title: "የገንባኳቸው ነገሮች።", subtitle: "ሀሳቦችን ወደ ተግባራዊ ዲጂታል መፍትሄዎች መለወጥ።",
     filters: { all: "ሁሉም", web: "የድር መተግበሪያዎች", ai: "AI መተግበሪያዎች", business: "የንግድ መፍትሄዎች", development: "በልማት ላይ" },
-    status: { live: "ቀጥታ ድረ-ገጽ", development: "በልማት ላይ", initiative: "ቀጣይ ተነሳሽነት" }, demo: "ቀጥታ ማሳያ", website: "ድረ-ገጽ ጎብኝ", details: "የፕሮጀክት ዝርዝር", noGithub: "የሕዝብ ማከማቻ አገናኝ አልተሰጠም", closeDetails: "የፕሮጀክት ዝርዝር ዝጋ",
-    items: { osu: { description: "ተጠቃሚዎች የOromia State University ኦፊሴላዊ መረጃ በተፈጥሮ ቋንቋ ጥያቄዎች እንዲያገኙ የተነደፈ AI ረዳት።", detail: "ሥርዓቱ ተዛማጅ፣ በምንጮች ላይ የተመሠረቱ መልሶችን ለመስጠት በዩኒቨርሲቱ ሰነዶችና በእውቀት ማግኛ ላይ ተነድፏል።" }, batu: { description: "የባቱ ከተማ መስህቦችን፣ ሆቴሎችን፣ ሬስቶራንቶችንና የቱሪዝም እድሎችን የሚያሳይ ዲጂታል መድረክ።", detail: "የከተማዋን የቱሪዝም ተሞክሮዎችና ተግባራዊ የጎብኚ መረጃዎች የሚያቀርብ የድር መድረክ።" }, humsj: { description: "ደንበኞችን ከአካባቢ ንግዶችና ሻጮች ጋር ለማገናኘት የተነደፈ የመስመር ላይ ግብይት መድረክ።", detail: "በአካባቢ ግብይት ግንኙነቶች ላይ ያተኮረ ዲጂታል ገበያ ፅንሰ-ሀሳብ።" }, tibabude: { description: "ለTiba Bude Academy and Primary School የተሠራ ድረ-ገጽ፣ አስተዳደራዊ በይነገጽና PHP/MySQL ማስተናገጃ አርክቴክቸር ያለው።", detail: "አስተዳደራዊ ተግባራትና PHP/MySQL ማስተናገጃ አርክቴክቸር ያለው የትምህርት ቤት ድረ-ገጽ።" }, coffee: { description: "የተሰቀሉ የቡና ቅጠሎች ምስሎችን በመጠቀም የቡና ተክል በሽታዎችን ለመለየት የተነደፈ AI መተግበሪያ።", detail: "በአሁን ጊዜ በልማት ላይ ነው። ያለመው ፍላጎት የተሰቀሉ የቡና ቅጠል ምስሎችን ለበሽታ መለያ ግብዓት ማድረግ ነው።" }, batuTech: { description: "በተግባራዊ ሶፍትዌር ልማት፣ AI መተግበሪያዎች፣ ዲጂታል መፍትሄዎችና የቴክኖሎጅ ትምህርት ላይ ያተኮረ ተነሳሽነት።", detail: "ሶፍትዌር ግንባታ፣ AI ሙከራ፣ ዲጂታል ችግር መፍታትና የቴክኖሎጅ ትምህርትን የሚያጣምር ተነሳሽነት።" }, milichat: { description: "በፖርትፎሊዮዬ ውስጥ የተካተተ ባለብዙ ቋንቋ AI ረዳት። Gemini APIና RAG በመጠቀም በተመረጠ የእውቀት መሠረት ላይ ጥያቄዎችን ይመልሳል።", detail: "MiliChat ከፖርትፎሊዮና ከግል የእውቀት መሠረት ተዛማጅ ሁኔታ በማግኘት መልስ ይፈጥራል፤ ምንጮችም ለጎብኚው ይታያሉ።" } },
+    status: { unavailable: "ማሳያው ለጊዜው አይገኝም", live: "ቀጥታ ድረ-ገጽ", development: "በልማት ላይ", initiative: "ቀጣይ ተነሳሽነት" }, demo: "ቀጥታ ማሳያ", website: "ድረ-ገጽ ጎብኝ", details: "የፕሮጀክት ዝርዝር", noGithub: "የሕዝብ ማከማቻ አገናኝ አልተሰጠም", closeDetails: "የፕሮጀክት ዝርዝር ዝጋ",
+    items: {
+  "forum": {
+    "description": "በEvangadi የትምህርት ጉዞ የተገነባ የውይይት ፕሮጀክት።",
+    "detail": "የተሰጠው አገናኝ በአሁኑ ጊዜ ገጹ አልተገኘም ይላል።"
+  },
+  "chatgpt": {
+    "description": "በChatGPT የተነሳሳ ንጹህ የውይይት በይነገጽ።",
+    "detail": "የግል በይነገጽ ፕሮጀክት። የAI አገልግሎቱ አልተረጋገጠም።"
+  },
+  "netflix": {
+    "description": "በNetflix የተነሳሳ የመዝናኛ በይነገጽ።",
+    "detail": "የግል ፕሮጀክት ነው፤ ኦፊሴላዊው Netflix አይደለም።"
+  }
+},
   },
   aiLab: {
     eyebrow: "06 / ልዩ AI ባህሪ", title: "MILICHAT AI LAB", tagline: "ዓለሜን በሰው ሰራሽ አስተዋይነት ያስሱ።",
     description: "MiliChatን ይተዋወቁ፤ በGemini APIና Retrieval-Augmented Generation የተገነባ የግል AI ረዳቴ። ስለ ዳራዬ፣ የትምህርት ጉዞዬ፣ ችሎታዎቼ፣ ሙያዊ ልምዴና ፕሮጀክቶቼ በተፈጥሮ ውይይት ለጎብኚዎች ይረዳል።",
-    chat: "ከMiliChat ጋር ይውደዱ", architecture: "AI አርክቴክቸር ይመልከቱ", online: "በተመረጠ እውቀት ላይ የተመሠረተ", identity: "አጠቃላይ ቻትቦት አይደለም። የሚሊዮን ሥራ መመሪያ።",
+    chat: "ከMiliChat ጋር ይውደዱ", architecture: "AI አርክቴክቸር ይመልከቱ", online: "በተመረጠ እውቀት ላይ የተመሠረተ", identity: "አጠቃላይ ቻትቦት አይደለም። የቢኒያም ሥራ መመሪያ።",
     retrievalTitle: "ማግኛ፣ እንደገና ስልጠና አይደለም", retrievalText: "MiliChat Geminiን እንደገና አያሠለጥንም። ተዛማጅ መረጃን በተለዋዋጭ ሁኔታ ያገኛል፣ ያንን ሁኔታ ከጥያቄዎ ጋር ያካትታልና መሠረት ያለው መልስ ይፈጥራል።",
     stepQuestion: "ጥያቄዎ", stepQuestionText: "በእንግሊዝኛ፣ በአማርኛ፣ በአፋን ኦሮሞ ወይም በዓረብኛ ይጠይቁ።", stepEmbed: "ሲማንቲክ ማግኛ", stepEmbedText: "ባለብዙ ቋንቋ ኤምቤዲንግ ተዛማጅ ትርጉምን በቋንቋዎች መካከል ያገኛል።", stepAnswer: "መሠረት ያለው መልስ", stepAnswerText: "Gemini በያዘው ምንጮች መሠረት በቋንቋዎ ይመልሳል።",
     featureLanguages: "የአራት ቋንቋ ውይይት", featureSources: "ሊታዩ የሚችሉ የምንጭ ማጣቀሻዎች", featurePrivate: "የግል የእውቀት አስተዳደር", exampleLabel: "ለመጠየቅ ይሞክሩ",
-    examples: ["ሚሊዮን ዋሪሶ ማን ነው?", "ሚሊዮን በEvangadi Tech ምን ተማረ?", "ስለ OSU AI Assistant ንግረኝ።"], stack: "Gemini · Embeddings · Semantic search · RAG",
+    examples: ["ቢኒያም ወልደሚካኤል ማን ነው?", "ቢኒያም በEvangadi Tech ምን ተማረ?", "ስለ Evangadi Forum ንግረኝ።"], stack: "Gemini · Embeddings · Semantic search · RAG",
   },
   chat: {
-    name: "MiliChat", role: "የሚሊዮን ባለብዙ ቋንቋ AI መመሪያ", open: "MiliChat ክፈት", close: "MiliChat ዝጋ", new: "አዲስ ውይይት", threads: "ውይይቶች", threadTitle: "አዲስ ውይይት",
-    welcome: "ሰላም! እኔ MiliChat ነኝ። ስለ ሚሊዮን ጉዞ፣ ችሎታዎች፣ ልምድ ወይም ፕሮጀክቶች ይጠይቁኝ።", placeholder: "ስለ ሚሊዮን ይጠይቁ…", send: "መልዕክት ላክ", stop: "ማመንጨት አቁም",
+    name: "MiliChat", role: "የቢኒያም ባለብዙ ቋንቋ AI መመሪያ", open: "MiliChat ክፈት", close: "MiliChat ዝጋ", new: "አዲስ ውይይት", threads: "ውይይቶች", threadTitle: "አዲስ ውይይት",
+    welcome: "ሰላም! እኔ MiliChat ነኝ። ስለ ቢኒያም ጉዞ፣ ችሎታዎች፣ ልምድ ወይም ፕሮጀክቶች ይጠይቁኝ።", placeholder: "ስለ ቢኒያም ይጠይቁ…", send: "መልዕክት ላክ", stop: "ማመንጨት አቁም",
     thinking: "ተዛማጅ እውቀት በመፈለግ ላይ…", sources: "ምንጮች", source: "ምንጭ", noSources: "መልሱ በአብነት ፖርትፎሊዮ መገለጫ ላይ የተመሠረተ ነው።", languageAuto: "ቋንቋ ራስ-ሰር ይለዩ", languageNotice: "በሚጠቀሙበት ቋንቋ እመልሳለሁ።", emptyThread: "ከMiliChat ጋር አዲስ ውይይት ይጀምሩ።",
     error: "ያንን መልስ ማጠናቀቅ አልቻልኩም። መልዕክትዎ እዚህ አለ—እንደገና ይሞክሩ።", rateLimit: "በአሁኑ ጊዜ ብዙ ጥያቄዎች አሉ። እባክዎ ትንሽ ይጠብቁና እንደገና ይሞክሩ።", deleteThread: "ውይይት ሰርዝ", clear: "ውይይት አጽዳ", persistence: "ታሪኩ በዚህ አሳሽ ይቆያል።", noPersistence: "ይህ ውይይት አይቀመጥም።",
   },
   contact: {
     eyebrow: "07 / እውቂያ", title: "ትርጉም ያለው ነገር እንገንባ።", description: "ሀሳብ፣ ፕሮጀክት ወይም እድል አለዎት? እንገናኝና ጠቃሚ ነገር እንፍጠር።", name: "ስም", namePlaceholder: "ስምዎ", email: "ኢሜይል", emailPlaceholder: "you@example.com", subject: "ርዕስ", subjectPlaceholder: "ምን መወያየት ይፈልጋሉ?", message: "መልዕክት", messagePlaceholder: "ስለ ሀሳብዎ፣ ፕሮጀክትዎ ወይም እድልዎ ይንገሩኝ…",
-    send: "መልዕክት ላክ", sending: "በመላክ ላይ…", success: "እናመሰግናለን—መልዕክትዎ ተልኳል።", error: "መልዕክትዎ መላክ አልተቻለም። እንደገና ይሞክሩ ወይም በማኅበራዊ አገናኞቹ ይገናኙ።", validation: "እባክዎ ሁሉንም መስኮች በትክክለኛ ኢሜይል ይሙሉ።", alternative: "ሌላ መንገድ ይመርጣሉ?", privacy: "መልዕክትዎ ሚሊዮን እንዲገመግመው በደህና ሁኔታ ይቀመጣል።",
+    send: "መልዕክት ላክ", sending: "በመላክ ላይ…", success: "እናመሰግናለን—መልዕክትዎ ተልኳል።", error: "መልዕክትዎ መላክ አልተቻለም። እንደገና ይሞክሩ ወይም በማኅበራዊ አገናኞቹ ይገናኙ።", validation: "እባክዎ ሁሉንም መስኮች በትክክለኛ ኢሜይል ይሙሉ።", alternative: "ሌላ መንገድ ይመርጣሉ?", privacy: "መልዕክትዎ ቢኒያም እንዲገመግመው በደህና ሁኔታ ይቀመጣል።",
   },
-  footer: { tagline: "ትርጉም ያላቸው ዲጂታል ተሞክሮዎችን መገንባት።", navigation: "ያስሱ", connect: "ይገናኙ", rights: "መብቶቹ በህግ የተጠበቁ ናቸው።", built: "በኢትዮጵያ በዓላማ የተገነባ።" },
+  footer: { tagline: "ትርጉም ያላቸው ዲጂታል ተሞክሮዎችን መገንባት።", navigation: "ያስሱ", connect: "ይገናኙ", rights: "መብቶቹ በህግ የተጠበቁ ናቸው።", built: "በዓላማና በጥንቃቄ የተገነባ።" },
   admin: {
     title: "የእውቀት አስተዳደር", subtitle: "የግል ሰነዶችና የMiliChat ማግኛ ጤንነት።", loginTitle: "የአስተዳዳሪ መግቢያ", loginDescription: "በተፈቀደ አስተዳዳሪ መለያ ይግቡ።", password: "የይለፍ ቃል", signIn: "ግባ", signOut: "ውጣ", signingIn: "በመግባት ላይ…", loginError: "ኢሜይሉ ወይም የይለፍ ቃሉ ትክክል አይደለም።", forbidden: "ይህ መለያ የአስተዳዳሪ መዳረሻ የለውም።", back: "ወደ ፖርትፎሊዮ ተመለስ", upload: "ሰነዶች ስቀል", choose: "ፋይሎች ምረጥ", drop: "PDF፣ DOCX፣ TXT፣ Markdown፣ ምስል፣ ሰንጠረዥ ወይም CSV ፋይሎችን ይምረጡ።",
     language: "የሰነድ ቋንቋ", auto: "ራስ-ሰር ይለዩ", mixed: "ድብልቅ ቋንቋ", process: "ስቀልና አሰካ", processing: "በሂደት ላይ…", reprocess: "እንደገና አስኪዳ", delete: "ሰርዝ", confirmDelete: "ይህን ሰነድና ሁሉንም የተካተቱ ክፍሎች ሰርዝ?", search: "ሰነዶች ፈልግ", filterStatus: "በሁኔታ አጣራ", allStatuses: "ሁሉም ሁኔታዎች", documents: "ሰነዶች", noDocuments: "ምንም ሰነዶች አይዛመዱም።", extracted: "የተገኘ ጽሑፍ", metadata: "የሰነድ ዝርዝር", chunks: "ክፍሎች", embeddings: "ኤምቤዲንግ", pages: "የገጽ ማጣቀሻዎች",

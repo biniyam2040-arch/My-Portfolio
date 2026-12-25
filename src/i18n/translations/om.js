@@ -3,22 +3,22 @@ export default {
   nav: { home: "Fuula duraa", about: "Waa’ee koo", skills: "Dandeettii", journey: "Imala", experience: "Muuxannoo", projects: "Pirojeektii", aiLab: "AI Lab", contact: "Quunnamaa", talk: "Haa mari’annu", menu: "Seensa banadhu", close: "Seensa cufi", admin: "Bulchiinsa beekumsaa" },
   common: { loading: "Fe’amaa jira…", optional: "Filataa", learnMore: "Dabalata baradhu", viewDetails: "Bal’ina pirojeektii", close: "Cufi", previous: "Dura", next: "Itti aansaa", openLink: "Fuula haaraa keessatti bani", showTopics: "Mata duree agarsiisi", hideTopics: "Mata duree dhoksi", copy: "Garagalchi", copied: "Garagalfame", retry: "Irra deebi’ii yaali", backHome: "Gara portfolio dee’i" },
   hero: {
-    eyebrow: "NAGAA, ANI MILLION WARISO.", titleA: "MUUXANNOO DIJITAALAA", titleB: "IJAARUU.", titleC: "FURMAATA SAMMAA", titleD: "IJAARUU.",
+    eyebrow: "NAGAA, ANI BINIYAM WELDEMIKAEL.", titleA: "Sirna AI.", titleB: "Yaada full-stack.", titleC: "Addunyaa dhugaatiif", titleD: "kan ijaarame.",
     role: "Full-Stack Developer · AI-Powered Application Developer",
     description: "Yaada gara furmaata dijitaalaa hojiitti hiika nan jijjiira. Websaayitii deeggartuu irraa kaasee hanga applikeeshinii full-stack fi sirna AI beekamuu, teknooloojiin rakkina dhugaa furu ijaaruu jaalladha.",
-    explore: "Hojii Koo Daawwadhu", connect: "Haa Wal Quunnamnu", cv: "CV Buufadhu", cvUnavailable: "Faayiliin CV dhiyootti dhufa", location: "Itoophiyaa", portraitAlt: "Million Wariso uffata burgundy uffatee duugaa gurraacha dursee",
+    explore: "Hojii Koo Daawwadhu", connect: "Haa Wal Quunnamnu", cv: "CV Buufadhu", cvUnavailable: "Faayiliin CV dhiyootti dhufa", location: "", portraitAlt: "Biniyam Weldemikael",
     cardLabel: "Injinirummaa kaayyoo qabu", cardText: "Softiweerii namoota, hawaasa fi rakkina hojiirra oolu yaada keessa qabu.", scroll: "Dabalataaf gadi bu’i",
   },
   about: {
     eyebrow: "01 / WAA’EE KOO", title: "KOODII IRRA DARBEE.",
-    lead: "Ani Million Wariso, barataa Information Systems Yuunivarsiitii Haramayaa fi Full-Stack Developer oomisha dijitaalaa fayyadamuu ijaaruu jaalladhu.",
+    lead: "Ani Biniyam Weldemikael, Full-Stack Developer yaada gara oomisha dijitaalaa fayyadama qabuutti jijjiiruudha.",
     paragraph1: "Imali koo bu’uura kompiitaraa, HTML fi CSS irraa jalqabe. Sana booda JavaScript, loogikii sagantaa, web development deeggartuu, React, Node.js, kuusaa daataa, REST APIs fi applikeeshinii AI hojjechuu nan qorate.",
     paragraph2: "Pirojeektii hojiirra oolu, barumsa wal tumuu fi eegalummaa teknooloojii keessatti, rakkina dhugaa barnoota, daldala, qonna fi hawaasa koo keessa jiru furuu fedhii nan qabaadha.",
     paragraph3: "Teknooloojiin bu’aa isaa dhugaa dhiibbaa baraaru qabaatu isa fayyadama jedhe nan amana.",
     philosophy: "Kaayyoodhaan ijaari. Tasuma barachuu itti fufi. Teknooloojii baraaru uumi.", philosophyLabel: "Falsaffaa ijaarsa koo",
-    education: "Barnoota", degree: "BSc Information Systems · Barataa waggaa afuraffaa", scholarship: "Argataa skolaarshippii Evangadi Tech", course: "AI-Powered Full-Stack Application Development", completed: "Sadaasa 21, 2026 xumurame",
+    education: "Barnoota", degree: "Full-Stack Application Development", scholarship: "Argataa skolaarshippii Evangadi Tech", course: "AI-Powered Full-Stack Application Development", completed: "Sadaasa 21, 2026 xumurame",
     interests: "Buufata dhiibbaa", interestList: "Barnoota · Daldala · Qonna · Hawaasa", basedIn: "Naannoo", identity: "Eenyummaa hojii",
-    graduationAlt: "Million Wariso ragaa xumura Evangadi Tech qabatee", milestone: "Sadarkaa barumsaa", graduationCaption: "Evangadi Tech · AI-Powered Development Program",
+    graduationAlt: "Biniyam Weldemikael ragaa xumura Evangadi Tech qabatee", milestone: "Sadarkaa barumsaa", graduationCaption: "Evangadi Tech · AI-Powered Development Program",
   },
   journey: {
     eyebrow: "02 / IMALA BARUMSAA", title: "HTML IRRAA HANGA AI-POWERED APPLICATION DEVELOPMENT.", description: "Seenaa barumsaa dhugaa koorsii Evangadi Tech AI-Powered Full-Stack Application Development.",
@@ -34,28 +34,41 @@ export default {
   projects: {
     eyebrow: "05 / PIROJEKTII FILATAMOO", title: "WANTI IJAARE.", subtitle: "Yaada gara furmaata dijitaalaa hojiirra oolutti jijjiiruu.",
     filters: { all: "Hunda", web: "Web Applications", ai: "AI Applications", business: "Business Solutions", development: "Ijaararraa jiru" },
-    status: { live: "Websaayitii hojjechaa", development: "Ijaararraa jira", initiative: "Eegalummaa itti fufaa" }, demo: "Demo hojjechaa", website: "Websaayitii daawwadhu", details: "Bal’ina pirojeektii", noGithub: "Liinkii kuusaa ummataa hin kenamin", closeDetails: "Bal’ina pirojeektii cufi",
-    items: { osu: { description: "Gargaaraa AI fayyadamaan Oromia State University keessaa odeeffannoo ofiisiyaalaa gaaffii afaan ummataatiin argachuuf gargaaru.", detail: "Sirni kun sanada yuunivarsiitii fi beekumsa argachuu irratti hundaa’ee deebii madda irratti hundaa’e kennuuf qophaa’e." }, batu: { description: "Waltajjii turiizimii dijitaalaa naannoo hawaasa Batu City, hoteela, mana nyaataa fi carraa turiizimii agarsiisu.", detail: "Waltajjii weebii muuxannoo turiizimii magaalattii fi odeeffannoo hojiirra oolu daawwattootaaf kennu." }, humsj: { description: "Waltajjii bitachuu onlaayinii maamiltoota fi daldaltoota naannoo wal qunnamsiisuuf qophaa’e.", detail: "Yaada gabaa dijitaalaa walqunnamaa bitachuu naannoo irratti xiyyeefatu." }, tibabude: { description: "Websaayitii Tiba Bude Academy and Primary School, interface bulchiinsaa fi PHP/MySQL hosting architecture qabu.", detail: "Websaayitii mana barumsaa hojii bulchiinsaa fi PHP/MySQL hosting architecture qabu." }, coffee: { description: "Applikeeshinii AI suuraa baala buna ergamaan dhukkuba biqiltuu buna adda baasuuf qophaa’e.", detail: "Amma ijaararraa jira. Muuxannoon kaayefame suuraa baala buna ergamaa akka galtee dhukkuba adda baasutti fayyadamuudha." }, batuTech: { description: "Eegalummaa teknooloojii software development hojiirra oolu, applikeeshinii AI, furmaata dijitaalaa fi barnoota teknooloojii irratti xiyyeefatu.", detail: "Eegalummaa ijaarsa softiweerii, qorannoo AI, furmaata dijitaalaa fi barumsa teknooloojii walitti fidu." }, milichat: { description: "Gargaaraa AI afaan baay’ee portfolio koo keessatti makame. Gemini API fi RAG fayyadamuun gaaffii deebisu kuusaa beekumsaa filatame irratti hundaa’a.", detail: "MiliChat context portfolio fi kuusaa beekumsaa dhunfaa irraa barbaadaa dee’ii uuma; maddi daawwattootaf mul’ata." } },
+    status: { unavailable: "Demo amma hin jiru", live: "Websaayitii hojjechaa", development: "Ijaararraa jira", initiative: "Eegalummaa itti fufaa" }, demo: "Demo hojjechaa", website: "Websaayitii daawwadhu", details: "Bal’ina pirojeektii", noGithub: "Liinkii kuusaa ummataa hin kenamin", closeDetails: "Bal’ina pirojeektii cufi",
+    items: {
+  "forum": {
+    "description": "Pirojeektii forum imala barumsaa Evangadi keessatti ijaarame.",
+    "detail": "Liinkiin kenname amma fuula hin argamne agarsiisa."
+  },
+  "chatgpt": {
+    "description": "Interface marii ChatGPT irraa kaka’umsa argate.",
+    "detail": "Pirojeektii interface dhuunfaa. Hojii AI hin mirkanoofne."
+  },
+  "netflix": {
+    "description": "Interface bashannanaa Netflix irraa kaka’umsa argate.",
+    "detail": "Pirojeektii dhuunfaa; tajaajila Netflix ofiisiyaalaa miti."
+  }
+},
   },
   aiLab: {
     eyebrow: "06 / AMALA AI ADDAA", title: "MILICHAT AI LAB", tagline: "Addunya koo sammuun nam-toleef qoradhu.",
     description: "MiliChat, gargaaraa AI koo Gemini API fi Retrieval-Augmented Generation irraa ijaarame. Daawwattootaaf waa’ee koo, imala barumsaa, dandeettii, muuxannoo hojii fi pirojeektii koo mariin afaan ummataatiin beeksisa.",
-    chat: "MiliChat waliin mari’adhu", architecture: "AI Architecture qoradhu", online: "Beekumsa filatame irratti hundaa’e", identity: "Chatbot waliigalaa miti. Qajeelcha hojii Million.",
+    chat: "MiliChat waliin mari’adhu", architecture: "AI Architecture qoradhu", online: "Beekumsa filatame irratti hundaa’e", identity: "Chatbot waliigalaa miti. Qajeelcha hojii Biniyam.",
     retrievalTitle: "Argachuu, irra deebi’ee leenjisuu miti", retrievalText: "MiliChat Gemini irra deebi’ee hin leenjisu. Odeeffannoo barbaachisu haala jijjiiramaadhaan argata, context gaaffii keetii waliin makata, dee’ii bu’uura qabu uuma.",
     stepQuestion: "Gaaffii kee", stepQuestionText: "Ingilizii, Amaariffaa, Afaan Oromoo ykn Arabiffaatiin gaafadhu.", stepEmbed: "Semantic retrieval", stepEmbedText: "Embedding afaan baay’ee hiika wal fakkaatu afaanota gidduu argata.", stepAnswer: "Dee’ii bu’uura qabu", stepAnswerText: "Gemini madda argatame fayyadamuun afaan keetiin deebisa.",
-    featureLanguages: "Marii afaan afurii", featureSources: "Madda mul’atu", featurePrivate: "Bulchiinsa beekumsaa dhunfaa", exampleLabel: "Kana gaafadhu", examples: ["Million Wariso eenyu?", "Million Evangadi Tech keessatti maal barate?", "Waa’ee OSU AI Assistant na himi."], stack: "Gemini · Embeddings · Semantic search · RAG",
+    featureLanguages: "Marii afaan afurii", featureSources: "Madda mul’atu", featurePrivate: "Bulchiinsa beekumsaa dhunfaa", exampleLabel: "Kana gaafadhu", examples: ["Biniyam Weldemikael eenyu?", "Biniyam Evangadi Tech keessatti maal barate?", "Waa’ee Evangadi Forum na himi."], stack: "Gemini · Embeddings · Semantic search · RAG",
   },
   chat: {
-    name: "MiliChat", role: "Qajeelcha AI afaan baay’ee Million", open: "MiliChat bani", close: "MiliChat cufi", new: "Marii haaraa", threads: "Marilee", threadTitle: "Marii haaraa",
-    welcome: "Nagaa! Ani MiliChat. Waa’ee imala, dandeettii, muuxannoo ykn pirojeektii Million na gaafadhu.", placeholder: "Waa’ee Million gaafadhu…", send: "Ergaa ergi", stop: "Uumuu dhaabi",
+    name: "MiliChat", role: "Qajeelcha AI afaan baay’ee Biniyam", open: "MiliChat bani", close: "MiliChat cufi", new: "Marii haaraa", threads: "Marilee", threadTitle: "Marii haaraa",
+    welcome: "Nagaa! Ani MiliChat. Waa’ee imala, dandeettii, muuxannoo ykn pirojeektii Biniyam na gaafadhu.", placeholder: "Waa’ee Biniyam gaafadhu…", send: "Ergaa ergi", stop: "Uumuu dhaabi",
     thinking: "Beekumsa barbaachisu barbaadaa jira…", sources: "Maddawwan", source: "Madda", noSources: "Dee’iin kun pirootfaayilii portfolio keessa jiru irratti hundaa’e.", languageAuto: "Ofii isaaniin adda baasi", languageNotice: "Afaan ati itti fayyadamtuun nan deebisa.", emptyThread: "MiliChat waliin marii haaraa jalqabi.",
     error: "Dee’ii sana xumuruu hin dandeenye. Ergaan kee as jira—irrа deebi’ii yaali.", rateLimit: "Amma gaaffiin baay’ee. Maraa eegiit irra deebi’ii yaali.", deleteThread: "Marii haq", clear: "Marii qulqulleessi", persistence: "Seenaa kun browser kana keessa ni kuufama.", noPersistence: "Mariin kun hin kuufamne.",
   },
   contact: {
     eyebrow: "07 / QUUNNAMAA", title: "WANTA BARAARU HAA IJAARNU.", description: "Yaada, pirojeektii ykn carraa qabduu? Haa wal quunnamnuu wanta fayyadama qabu haa uunnu.", name: "Maqaa", namePlaceholder: "Maqaa kee", email: "Imeelii", emailPlaceholder: "you@example.com", subject: "Mata duree", subjectPlaceholder: "Waa’ee maalii mari’achuu barbaadda?", message: "Ergaa", messagePlaceholder: "Waa’ee yaada, pirojeektii ykn carraa keetii na himi…",
-    send: "Ergaa Ergi", sending: "Ergamaa jira…", success: "Galatoomi—ergaan kee ergameera.", error: "Ergaan kee erguu hin dandeenye. Irra deebi’ii yaali ykn liinkii hawaasaa fayyadami.", validation: "Meeshaalee hunda imeelii sirrii ta’een guuti.", alternative: "Karaa biraa filattaa?", privacy: "Ergaan kee Million akka ilaalluuf nagaan kuufama.",
+    send: "Ergaa Ergi", sending: "Ergamaa jira…", success: "Galatoomi—ergaan kee ergameera.", error: "Ergaan kee erguu hin dandeenye. Irra deebi’ii yaali ykn liinkii hawaasaa fayyadami.", validation: "Meeshaalee hunda imeelii sirrii ta’een guuti.", alternative: "Karaa biraa filattaa?", privacy: "Ergaan kee Biniyam akka ilaalluuf nagaan kuufama.",
   },
-  footer: { tagline: "Muuxannoo dijitaalaa baraaru ijaaruu.", navigation: "Qoradhu", connect: "Quunnamaa", rights: "Mirgi hundi eegamaadha.", built: "Itoophiyaa keessatti kaayyoodhaan ijaarame." },
+  footer: { tagline: "Muuxannoo dijitaalaa baraaru ijaaruu.", navigation: "Qoradhu", connect: "Quunnamaa", rights: "Mirgi hundi eegamaadha.", built: "Kaayyoo fi of eeggannoodhaan ijaarame." },
   admin: {
     title: "Bulchiinsa beekumsaa", subtitle: "Sanada dhunfaa fi fayyaa argachuu MiliChat.", loginTitle: "Seensa bulchiinsaa", loginDescription: "Herrega bulchiinsaa hayyamamaadhaan seeni.", password: "Jecha darbii", signIn: "Seeni", signOut: "Ba’i", signingIn: "Seenaa jira…", loginError: "Imeeliin ykn jechi darbii sirrii miti.", forbidden: "Herrega kanaaf hayyama bulchiinsaa hin jiru.", back: "Gara portfolio dee’i", upload: "Sanada olkaa’i", choose: "Faayilota filadhu", drop: "PDF, DOCX, TXT, Markdown, suuraa, spreadsheet ykn CSV filadhu.",
     language: "Afaan sanadaa", auto: "Ofii isaaniin adda baasi", mixed: "Afaan wal makaa", process: "Olkaa’ii index godhi", processing: "Hojjechaa jira…", reprocess: "Irra deebi’ii hojjadhu", delete: "Haqi", confirmDelete: "Sanada kana fi chunk isaa hunda haquu?", search: "Sanada barbaadi", filterStatus: "Haalaan calaltuu", allStatuses: "Haala hunda", documents: "Sanada", noDocuments: "Sanadi walsimu hin jiru.", extracted: "Barruu baafame", metadata: "Bal’ina sanadaa", chunks: "Chunks", embeddings: "Embeddings", pages: "Waabaa fuulaa",

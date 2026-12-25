@@ -13,7 +13,7 @@ export const languages = [
 
 const dictionaries = { en, am, om, ar };
 const LanguageContext = createContext(null);
-const STORAGE_KEY = "million-portfolio-language";
+const STORAGE_KEY = "biniyam-portfolio-language";
 
 function readPath(dictionary, path) {
   return path.split(".").reduce((value, key) => value?.[key], dictionary);

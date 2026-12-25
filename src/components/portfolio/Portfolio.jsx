@@ -6,8 +6,7 @@ import {
   Languages, Leaf, Linkedin, MapPin, Menu, MessageCircle, Plus, Send, Server,
   ShieldCheck, Sprout, Terminal, X,
 } from "lucide-react";
-import portrait from "@/assets/million-wariso-portrait.png.asset.json";
-import graduation from "@/assets/million-wariso-evangadi-graduation.png.asset.json";
+import graduation from "@/assets/biniyam-evangadi-graduation.png.asset.json";
 import { useLanguage, LanguageSelect } from "@/i18n/LanguageContext";
 import { experience, profile, socialLinks } from "@/data/profile";
 import { journeyPhases } from "@/data/journey";
@@ -59,7 +58,7 @@ function Navigation() {
   return <>
     <header className={`site-header ${scrolled ? "scrolled" : ""}`}>
       <div className="container nav-shell">
-        <a className="brand" href="#home" aria-label="Million Wariso home"><span className="brand-monogram">MW</span><span className="brand-name">MILLION</span></a>
+        <a className="brand" href="#home" aria-label="Biniyam Weldemikael home"><span className="brand-monogram">BW</span><span className="brand-name">BINIYAM</span></a>
         <nav className="desktop-nav" aria-label="Primary navigation">
           {navItems.map((item) => <a key={item} className={`nav-link ${active === sectionIds[item] ? "active" : ""}`} href={`#${sectionIds[item]}`}>{t(`nav.${item}`)}</a>)}
         </nav>
@@ -84,14 +83,14 @@ function Hero() {
       <div className="hero-copy">
         <p className="eyebrow">{t("hero.eyebrow")}</p>
         <h1 className="hero-title" id="hero-title"><span>{t("hero.titleA")}</span><span>{t("hero.titleB")}</span><span>{t("hero.titleC")}</span><span>{t("hero.titleD")}</span></h1>
-        <p className="hero-role">{t("hero.role")}</p><p className="hero-description">{t("hero.description")}</p>
+        <div className="hero-tech" aria-label="Development technologies"><Code2 /><span>React</span><span>JS</span><span>Node.js</span><Database /><span>AI</span></div><p className="hero-description">{t("hero.description")}</p>
         <div className="hero-actions"><a className="button button-primary" href="#projects">{t("hero.explore")}<ArrowDown className="icon" /></a><a className="button button-outline" href="#contact">{t("hero.connect")}<ArrowUpRight className="icon" /></a><button className="button button-ghost" type="button" disabled title={t("hero.cvUnavailable")}><Download className="icon" />{t("hero.cv")}</button></div>
-        <div className="hero-meta"><span className="location-chip">{t("hero.location")}</span><SocialLinks /></div>
+        <div className="hero-meta"><span className="location-chip">{t("hero.role")}</span><SocialLinks /></div>
       </div>
-      <div className="hero-visual">
-        <div className="portrait-frame"><img src={portrait.url} alt={t("hero.portraitAlt")} fetchPriority="high" /></div>
-        <div className="hero-note"><span className="hero-note-label">{t("hero.cardLabel")}</span><p>{t("hero.cardText")}</p></div>
-        <span className="hero-code mono" aria-hidden="true">DESIGN · BUILD · LEARN · REPEAT</span>
+      <div className="hero-visual system-sculpture" aria-hidden="true">
+        <div className="sculpture-orbit orbit-a" /><div className="sculpture-orbit orbit-b" /><div className="sculpture-orbit orbit-c" />
+        <div className="sculpture-core"><span>BW</span><small>IDEA → IMPACT</small></div>
+        <span className="sculpture-label label-a">01 / INTERFACE</span><span className="sculpture-label label-b">02 / INTELLIGENCE</span><span className="sculpture-label label-c">03 / EXPERIENCE</span>
       </div>
     </div>
     <a className="scroll-cue" href="#about">{t("hero.scroll")}</a>
@@ -101,15 +100,13 @@ function Hero() {
 function About() {
   const { t } = useLanguage();
   const facts = [
-    { icon: GraduationCap, title: "education", primary: profile.university, text: "degree" },
     { icon: Award, title: "scholarship", primary: "Evangadi Tech", text: "course" },
     { icon: Sprout, title: "interests", primary: "", text: "interestList" },
-    { icon: MapPin, title: "basedIn", primary: profile.location, text: "identity" },
   ];
   return <section className="section" id="about"><div className="container">
     <SectionHeading eyebrow={t("about.eyebrow")} title={t("about.title")} />
     <div className="about-layout">
-      <div className="about-visual reveal"><figure className="graduation-frame"><img src={graduation.url} alt={t("about.graduationAlt")} loading="lazy" /><figcaption className="graduation-caption"><span>{t("about.graduationCaption")}</span><strong>{t("about.milestone")}</strong></figcaption></figure></div>
+      <div className="about-visual reveal"><figure className="graduation-frame"><img src={graduation.url} alt={t("about.graduationAlt")} width="1024" height="768" loading="lazy" /><figcaption className="graduation-caption"><span>{t("about.graduationCaption")}</span><strong>{t("about.milestone")}</strong></figcaption></figure></div>
       <div className="about-copy reveal"><p className="about-lead">{t("about.lead")}</p><p>{t("about.paragraph1")}</p><p>{t("about.paragraph2")}</p><p>{t("about.paragraph3")}</p>
         <div className="about-quote"><span>{t("about.philosophyLabel")}</span><blockquote>“{t("about.philosophy")}”</blockquote></div>
         <div className="about-facts">{facts.map(({ icon: Icon, title, primary, text }) => <div className="fact" key={title}><div className="fact-icon"><Icon className="icon" /></div><h3>{t(`about.${title}`)}</h3>{primary && <strong>{primary}</strong>}<p>{t(`about.${text}`)}</p></div>)}</div>
@@ -161,7 +158,7 @@ function Projects() {
   }, [selected]);
   return <section className="section" id="projects"><div className="container"><SectionHeading eyebrow={t("projects.eyebrow")} title={t("projects.title")} description={t("projects.subtitle")} />
     <div className="filter-bar" role="group" aria-label={t("projects.eyebrow")}>{projectFilters.map((item) => <button className={`filter-button ${filter === item ? "active" : ""}`} type="button" key={item} aria-pressed={filter === item} onClick={() => setFilter(item)}>{t(`projects.filters.${item}`)}</button>)}</div>
-    <div className="projects-grid">{filtered.map((project, index) => <article className={`project-card ${filter === "all" && index === 0 ? "featured" : ""}`} key={project.id}><div className="project-media">{project.image ? <img src={project.image} alt={`${project.title} preview`} loading="lazy" /> : <ProjectArtwork type={project.artwork} />}<span className="project-number">{project.number}</span></div><div className="project-body"><span className={`status-chip project-status ${project.statusKey.includes("live") ? "live" : ""}`}>{t(project.statusKey)}</span><h3 className="project-title">{project.title}</h3><p className="project-description">{t(project.descriptionKey)}</p>{project.technologies.length > 0 && <div className="project-tech">{project.technologies.map((tech) => <span className="tech-tag" key={tech}>{tech}</span>)}</div>}<div className="project-actions">{project.demo && <a className="button button-primary button-small" href={project.demo} target="_blank" rel="noreferrer">{t("projects.demo")}<ExternalLink className="icon" /></a>}<button className="button button-outline button-small" type="button" onClick={() => setSelected(project)}>{t("projects.details")}<ChevronRight className="icon" /></button></div></div></article>)}</div>
+    <div className="projects-grid">{filtered.map((project, index) => <article className={`project-card reveal visible ${filter === "all" && index === 0 ? "featured" : ""}`} key={project.id}><div className="project-media">{project.image ? <img src={project.image} alt={`${project.title} preview`} loading="lazy" /> : <ProjectArtwork type={project.artwork} />}<span className="project-number">{project.number}</span></div><div className="project-body"><span className={`status-chip project-status ${project.statusKey.includes("live") ? "live" : ""}`}>{t(project.statusKey)}</span><h3 className="project-title">{project.title}</h3><p className="project-description">{t(project.descriptionKey)}</p>{project.technologies.length > 0 && <div className="project-tech">{project.technologies.map((tech) => <span className="tech-tag" key={tech}>{tech}</span>)}</div>}<div className="project-actions">{project.demo && <a className="button button-primary button-small" href={project.demo} target="_blank" rel="noreferrer">{t("projects.demo")}<ExternalLink className="icon" /></a>}<button className="button button-outline button-small" type="button" onClick={() => setSelected(project)}>{t("projects.details")}<ChevronRight className="icon" /></button></div></div></article>)}</div>
   </div>{selected && <div className="modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setSelected(null); }}><section className="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title"><div className="project-modal-media">{selected.image ? <img src={selected.image} alt="" /> : <ProjectArtwork type={selected.artwork} />}</div><div className="project-modal-content"><div className="project-modal-header"><div><span className="status-chip">{t(selected.statusKey)}</span><h2 className="project-title" id="project-modal-title">{selected.title}</h2></div><button ref={closeRef} className="icon-button" type="button" aria-label={t("projects.closeDetails")} onClick={() => setSelected(null)}><X className="icon" /></button></div><p>{t(selected.descriptionKey)}</p><p>{t(selected.detailKey)}</p><div className="project-tech">{selected.technologies.map((tech) => <span className="tech-tag" key={tech}>{tech}</span>)}</div>{selected.demo ? <a className="button button-primary" href={selected.demo} target="_blank" rel="noreferrer">{t("projects.website")}<ExternalLink className="icon" /></a> : <p className="form-note">{t("projects.noGithub")}</p>}</div></section></div>}</section>;
 }
 
@@ -190,7 +187,7 @@ function Contact() {
     if (error) { setStatus("error"); setMessage(t("contact.error")); return; }
     event.target.reset(); setStatus("success"); setMessage(t("contact.success"));
   }
-  return <section className="section" id="contact"><div className="container contact-layout"><div className="contact-copy reveal"><p className="eyebrow">{t("contact.eyebrow")}</p><h2 className="section-title">{t("contact.title")}</h2><p>{t("contact.description")}</p><div className="contact-social"><h3>{t("contact.alternative")}</h3><SocialLinks labelled /></div></div><form className="contact-form reveal" onSubmit={submit} noValidate>
+  return <section className="section" id="contact"><div className="container contact-layout"><div className="contact-copy reveal"><p className="eyebrow">{t("contact.eyebrow")}</p><h2 className="section-title">{t("contact.title")}</h2><p>{t("contact.description")}</p><div className="contact-direct"><a href={`mailto:${profile.email}`}>{profile.email}<ArrowUpRight className="icon" /></a><a href={`tel:${profile.phone}`}>{profile.phone}<ArrowUpRight className="icon" /></a></div><div className="contact-social"><h3>{t("contact.alternative")}</h3><SocialLinks labelled /></div></div><form className="contact-form reveal" onSubmit={submit} noValidate>
     {[['name','text'],['email','email'],['subject','text']].map(([name, type]) => <div className={`form-field ${name === "subject" ? "full" : ""}`} key={name}><label htmlFor={`contact-${name}`}>{t(`contact.${name}`)}</label><input className="form-input" id={`contact-${name}`} name={name} type={type} placeholder={t(`contact.${name}Placeholder`)} autoComplete={name === "name" ? "name" : name === "email" ? "email" : "off"} required /></div>)}
     <div className="form-field full"><label htmlFor="contact-message">{t("contact.message")}</label><textarea className="form-textarea" id="contact-message" name="message" placeholder={t("contact.messagePlaceholder")} required /></div><div className="sr-only" aria-hidden="true"><label htmlFor="contact-website">Website</label><input id="contact-website" name="website" type="text" tabIndex="-1" autoComplete="off" /></div>
     {message && <p className={`form-message ${status}`} role="status">{message}</p>}<div className="form-footer"><p className="form-note">{t("contact.privacy")}</p><button className="button button-primary" type="submit" disabled={status === "sending"}>{status === "sending" ? t("contact.sending") : t("contact.send")}<Send className="icon" /></button></div>
@@ -199,7 +196,7 @@ function Contact() {
 
 function Footer() {
   const { t } = useLanguage();
-  return <footer className="site-footer"><div className="container"><div className="footer-grid"><div className="footer-brand"><a className="brand" href="#home"><span className="brand-monogram">MW</span><span className="brand-name">MILLION WARISO</span></a><p>{t("footer.tagline")}</p></div><div><h3 className="footer-title">{t("footer.navigation")}</h3><div className="footer-links">{navItems.slice(1, 7).map((item) => <a className="footer-link" key={item} href={`#${sectionIds[item]}`}>{t(`nav.${item}`)}</a>)}<a className="footer-link" href="/admin/knowledge">{t("nav.admin")}</a></div></div><div><h3 className="footer-title">{t("footer.connect")}</h3><SocialLinks labelled /></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Million Wariso. {t("footer.rights")}</span><span>{t("footer.built")}</span><LanguageSelect /></div></div></footer>;
+  return <footer className="site-footer"><div className="container"><div className="footer-grid"><div className="footer-brand"><a className="brand" href="#home"><span className="brand-monogram">BW</span><span className="brand-name">BINIYAM WELDEMIKAEL</span></a><p>{t("footer.tagline")}</p></div><div><h3 className="footer-title">{t("footer.navigation")}</h3><div className="footer-links">{navItems.slice(1, 7).map((item) => <a className="footer-link" key={item} href={`#${sectionIds[item]}`}>{t(`nav.${item}`)}</a>)}</div></div><div><h3 className="footer-title">{t("footer.connect")}</h3><SocialLinks labelled /></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Biniyam Weldemikael. {t("footer.rights")}</span><span>{t("footer.built")}</span><LanguageSelect /></div></div></footer>;
 }
 
 export default function Portfolio() {
@@ -218,5 +215,5 @@ export default function Portfolio() {
     if (question) window.sessionStorage.setItem(`milichat-draft:${id}`, question);
     navigate({ to: "/chat/$threadId", params: { threadId: id } });
   }
-  return <><a className="skip-link" href="#main-content">Skip to content</a><div className="site-loader" aria-hidden="true"><span className="loader-mark">MW</span><span className="loader-line" /></div><Navigation /><main id="main-content"><Hero /><About /><Journey /><Skills /><Experience /><Projects /><AILab onOpenChat={openChat} /><Contact /></main><Footer /><button className="chat-launcher" type="button" aria-label={t("chat.open")} onClick={() => openChat()}><span className="chat-launcher-pulse" aria-hidden="true" /><span className="chat-launcher-mark">MC</span></button></>;
+  return <><a className="skip-link" href="#main-content">Skip to content</a><Navigation /><main id="main-content"><Hero /><About /><Journey /><Skills /><Experience /><Projects /><AILab onOpenChat={openChat} /><Contact /></main><Footer /><button className="chat-launcher" type="button" aria-label={t("chat.open")} onClick={() => openChat()}><span className="chat-launcher-pulse" aria-hidden="true" /><span className="chat-launcher-mark">MC</span></button></>;
 }
