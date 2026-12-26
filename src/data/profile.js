@@ -4,7 +4,7 @@ export const socialLinks = [
 ];
 
 export const profile = {
-  name: "Biniyam Weldemikael",
+  name: "Biniyam Woldmichael",
   monogram: "BW",
   email: "biniyam2040@gamil.com",
   phone: "+13122709194",

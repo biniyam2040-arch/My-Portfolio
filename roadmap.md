@@ -1,6 +1,6 @@
 # Current work
 
-- [ ] Rebrand the portfolio and multilingual assistant for Biniyam Weldemikael.
+- [ ] Rebrand the portfolio and multilingual assistant for Biniyam Woldmichael.
 - [ ] Replace projects and contacts, preserve Evangadi learning and skills, add Biniyam’s About photo.
 - [ ] Apply blue styling, new logo/fonts, static hero text, and distinctive section motion.
 - [ ] Check desktop/mobile, languages, project details, and package compatibility.

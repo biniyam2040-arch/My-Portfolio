@@ -10,7 +10,9 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as ChatThreadIdRouteImport } from './routes/chat.$threadId'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as ApiPortfolioContentRouteImport } from './routes/api/portfolio-content'
+import { Route as ApiAdminAuthRouteImport } from './routes/api/admin/auth'
 import { Route as ApiPublicChatRouteImport } from './routes/api/public/chat'
 
 const IndexRoute = IndexRouteImport.update({
@@ -18,9 +20,19 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ChatThreadIdRoute = ChatThreadIdRouteImport.update({
-  id: '/chat/$threadId',
-  path: '/chat/$threadId',
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPortfolioContentRoute = ApiPortfolioContentRouteImport.update({
+  id: '/api/portfolio-content',
+  path: '/api/portfolio-content',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminAuthRoute = ApiAdminAuthRouteImport.update({
+  id: '/api/admin/auth',
+  path: '/api/admin/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicChatRoute = ApiPublicChatRouteImport.update({
@@ -31,31 +43,55 @@ const ApiPublicChatRoute = ApiPublicChatRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/chat/$threadId': typeof ChatThreadIdRoute
+  '/admin': typeof AdminRoute
+  '/api/portfolio-content': typeof ApiPortfolioContentRoute
+  '/api/admin/auth': typeof ApiAdminAuthRoute
   '/api/public/chat': typeof ApiPublicChatRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/chat/$threadId': typeof ChatThreadIdRoute
+  '/admin': typeof AdminRoute
+  '/api/portfolio-content': typeof ApiPortfolioContentRoute
+  '/api/admin/auth': typeof ApiAdminAuthRoute
   '/api/public/chat': typeof ApiPublicChatRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/chat/$threadId': typeof ChatThreadIdRoute
+  '/admin': typeof AdminRoute
+  '/api/portfolio-content': typeof ApiPortfolioContentRoute
+  '/api/admin/auth': typeof ApiAdminAuthRoute
   '/api/public/chat': typeof ApiPublicChatRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/chat/$threadId' | '/api/public/chat'
+  fullPaths:
+    | '/'
+    | '/admin'
+    | '/api/portfolio-content'
+    | '/api/admin/auth'
+    | '/api/public/chat'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/chat/$threadId' | '/api/public/chat'
-  id: '__root__' | '/' | '/chat/$threadId' | '/api/public/chat'
+  to:
+    | '/'
+    | '/admin'
+    | '/api/portfolio-content'
+    | '/api/admin/auth'
+    | '/api/public/chat'
+  id:
+    | '__root__'
+    | '/'
+    | '/admin'
+    | '/api/portfolio-content'
+    | '/api/admin/auth'
+    | '/api/public/chat'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  ChatThreadIdRoute: typeof ChatThreadIdRoute
+  AdminRoute: typeof AdminRoute
+  ApiPortfolioContentRoute: typeof ApiPortfolioContentRoute
+  ApiAdminAuthRoute: typeof ApiAdminAuthRoute
   ApiPublicChatRoute: typeof ApiPublicChatRoute
 }
 
@@ -68,11 +104,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/chat/$threadId': {
-      id: '/chat/$threadId'
-      path: '/chat/$threadId'
-      fullPath: '/chat/$threadId'
-      preLoaderRoute: typeof ChatThreadIdRouteImport
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/portfolio-content': {
+      id: '/api/portfolio-content'
+      path: '/api/portfolio-content'
+      fullPath: '/api/portfolio-content'
+      preLoaderRoute: typeof ApiPortfolioContentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin/auth': {
+      id: '/api/admin/auth'
+      path: '/api/admin/auth'
+      fullPath: '/api/admin/auth'
+      preLoaderRoute: typeof ApiAdminAuthRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/chat': {
@@ -87,7 +137,9 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  ChatThreadIdRoute: ChatThreadIdRoute,
+  AdminRoute: AdminRoute,
+  ApiPortfolioContentRoute: ApiPortfolioContentRoute,
+  ApiAdminAuthRoute: ApiAdminAuthRoute,
   ApiPublicChatRoute: ApiPublicChatRoute,
 }
 export const routeTree = rootRouteImport

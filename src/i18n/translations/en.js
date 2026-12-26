@@ -3,7 +3,7 @@ export default {
   nav: { home: "Home", about: "About", skills: "Skills", journey: "Journey", experience: "Experience", projects: "Projects", aiLab: "AI Lab", contact: "Contact", talk: "Let’s Talk", menu: "Open navigation", close: "Close navigation", admin: "Knowledge admin" },
   common: { loading: "Loading…", optional: "Optional", learnMore: "Learn more", viewDetails: "View project details", close: "Close", previous: "Previous", next: "Next", openLink: "Open in a new tab", showTopics: "Show topics", hideTopics: "Hide topics", copy: "Copy", copied: "Copied", retry: "Try again", backHome: "Back to portfolio" },
   hero: {
-    eyebrow: "HELLO, I’M BINIYAM WELDEMIKAEL.",
+    eyebrow: "HELLO, I’M BINIYAM Woldmichael.",
     titleA: "AI-powered systems.",
     titleB: "Full-stack thinking.",
     titleC: "Built for the",
@@ -11,12 +11,12 @@ export default {
     role: "Full-Stack Developer · AI-Powered Application Developer",
     description: "Building innovative digital solutions to solve real-world problems and help businesses grow.",
     explore: "Explore My Work", connect: "Let’s Work Together", cv: "Download CV", cvUnavailable: "CV file coming soon", location: "",
-    portraitAlt: "Biniyam Weldemikael",
+    portraitAlt: "Biniyam Woldmichael",
     cardLabel: "Purpose-led engineering", cardText: "Software with people, communities, and practical problems in mind.", scroll: "Scroll to discover",
   },
   about: {
     eyebrow: "01 / ABOUT ME", title: "BEYOND THE CODE.",
-    lead: "I’m Biniyam Weldemikael, a Full-Stack Developer passionate about turning ideas into useful digital products.",
+    lead: "I’m Biniyam Woldmichael, a Full-Stack Developer passionate about turning ideas into useful digital products.",
     paragraph1: "My journey began with computer fundamentals, HTML, and CSS. Over time, I explored JavaScript, programming logic, responsive web development, React, Node.js, databases, REST APIs, and AI-powered application development.",
     paragraph2: "Through practical projects, collaborative learning, and technology initiatives, I have developed an interest in creating solutions that address real problems in education, business, agriculture, and my community.",
     paragraph3: "I believe technology is most valuable when it creates meaningful impact.",
@@ -24,7 +24,7 @@ export default {
     philosophyLabel: "My development philosophy", education: "Education", degree: "Full-Stack Application Development",
     scholarship: "Evangadi Tech Scholarship recipient", course: "AI-Powered Full-Stack Application Development", completed: "Completed November 21, 2026",
     interests: "Areas of impact", interestList: "Education · Business · Agriculture · Community", basedIn: "Based in", identity: "Professional identity",
-    graduationAlt: "Biniyam Weldemikael holding his Evangadi Tech certificate of completion", milestone: "A learning milestone", graduationCaption: "Evangadi Tech · AI-Powered Development Program",
+    graduationAlt: "Biniyam Woldmichael holding his Evangadi Tech certificate of completion", milestone: "A learning milestone", graduationCaption: "Evangadi Tech · AI-Powered Development Program",
   },
   journey: {
     eyebrow: "02 / LEARNING JOURNEY", title: "FROM HTML TO AI-POWERED APPLICATION DEVELOPMENT.",
@@ -81,7 +81,7 @@ export default {
     stepEmbed: "Semantic retrieval", stepEmbedText: "Multilingual embeddings find related meaning across languages.",
     stepAnswer: "Grounded answer", stepAnswerText: "Gemini responds in your language using the retrieved sources.",
     featureLanguages: "Four-language conversation", featureSources: "Visible source references", featurePrivate: "Private knowledge management",
-    exampleLabel: "Try asking", examples: ["Who is Biniyam Weldemikael?", "What did Biniyam learn at Evangadi Tech?", "Tell me about the Evangadi Forum."],
+    exampleLabel: "Try asking", examples: ["Who is Biniyam Woldmichael?", "What did Biniyam learn at Evangadi Tech?", "Tell me about the Evangadi Forum."],
     stack: "Gemini · Embeddings · Semantic search · RAG",
   },
   chat: {

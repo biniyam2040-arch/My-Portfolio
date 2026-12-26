@@ -6,7 +6,7 @@ export default {
     eyebrow: "مرحباً، أنا بنيام ويلدميكائيل.", titleA: "أنظمة مدعومة بالذكاء الاصطناعي.", titleB: "تفكير Full-Stack.", titleC: "مصممة للعالم", titleD: "الحقيقي.",
     role: "مطوّر Full-Stack · مطوّر تطبيقات مدعومة بالذكاء الاصطناعي",
     description: "أحوّل الأفكار إلى حلول رقمية عملية. من المواقع المتجاوبة وتطبيقات Full-Stack إلى الأنظمة الذكية المدعومة بالذكاء الاصطناعي، أستمتع ببناء تقنيات تحل مشكلات العالم الحقيقي.",
-    explore: "استكشف أعمالي", connect: "لنتواصل", cv: "تنزيل السيرة الذاتية", cvUnavailable: "ملف السيرة الذاتية قريباً", location: "", portraitAlt: "Biniyam Weldemikael",
+    explore: "استكشف أعمالي", connect: "لنتواصل", cv: "تنزيل السيرة الذاتية", cvUnavailable: "ملف السيرة الذاتية قريباً", location: "", portraitAlt: "Biniyam Woldmichael",
     cardLabel: "هندسة هادفة", cardText: "برمجيات تضع الناس والمجتمعات والمشكلات العملية في الاعتبار.", scroll: "مرّر للاستكشاف",
   },
   about: {

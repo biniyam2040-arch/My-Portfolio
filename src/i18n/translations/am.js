@@ -6,7 +6,7 @@ export default {
     eyebrow: "ሰላም፣ እኔ ቢኒያም ወልደሚካኤል ነኝ።", titleA: "በAI የሚሠሩ ሥርዓቶች።", titleB: "ፉል-ስታክ አስተሳሰብ።", titleC: "ለእውነተኛው ዓለም", titleD: "የተገነባ።",
     role: "ፉል-ስታክ ዴቨሎፐር · በAI የሚሠሩ መተግበሪያዎች ዴቨሎፐር",
     description: "ሀሳቦችን ወደ ተግባራዊ ዲጂታል መፍትሄዎች እለውጣለሁ። ከምላሽ ሰጪ ድረ-ገጾችና ፉል-ስታክ መተግበሪያዎች እስከ ብልህ AI ሥርዓቶች፣ እውነተኛ ችግሮችን የሚፈታ ቴክኖሎጅ መገንባት እወዳለሁ።",
-    explore: "ሥራዎቼን ይመልከቱ", connect: "እንገናኝ", cv: "CV አውርድ", cvUnavailable: "የCV ፋይል በቅርቡ ይመጣል", location: "", portraitAlt: "Biniyam Weldemikael",
+    explore: "ሥራዎቼን ይመልከቱ", connect: "እንገናኝ", cv: "CV አውርድ", cvUnavailable: "የCV ፋይል በቅርቡ ይመጣል", location: "", portraitAlt: "Biniyam Woldmichael",
     cardLabel: "ዓላማ ያለው ኢንጂነሪንግ", cardText: "ሰዎችን፣ ማህበረሰቦችንና ተግባራዊ ችግሮችን ያሰበ ሶፍትዌር።", scroll: "ለማወቅ ወደ ታች ይሂዱ",
   },
   about: {

@@ -15,6 +15,7 @@ dist-ssr
 .tanstack/**
 .nitro
 *.local
+data/admin-auth.json
 
 # Wrangler / Cloudflare
 .wrangler/
